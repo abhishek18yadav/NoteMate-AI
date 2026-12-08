@@ -47,6 +47,8 @@ npm dev
 cd backend
 npm install
 npm dev
+Backend - [https://notemate-ai-8zxb.onrender.com]
+Frontend-[https://notemateai20.netlify.app/]
 
 Env.
 PORT - Backend port
